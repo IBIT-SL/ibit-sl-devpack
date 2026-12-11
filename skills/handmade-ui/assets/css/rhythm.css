@@ -1,0 +1,17 @@
+/* Section rhythm: generous bands, rounded inset surfaces, one short accent rule before titles. */
+:root { --inset: .75rem; }
+.sec { padding-block: clamp(4rem, 2.5rem + 5vw, 6rem); }
+.sec.alt, .sec.dark, .sec.accent, .sec.white { margin-inline: var(--inset); border-radius: var(--r-lg); }
+.sec.alt { background: var(--paper-2); }
+.sec.alt + .sec.alt { margin-top: var(--s-3); }
+.sec.white { background: var(--white); }
+.sec.dark { background: var(--brand-900); color: var(--on-brand-2); }
+.sec.dark h2, .sec.dark h3 { color: var(--white); }
+.sec.dark a { color: var(--accent-300); }
+.sec.dark .lede, .sec.dark p { color: var(--on-brand-2); }   /* body text on a dark band must be light */
+.sec.accent { background: var(--accent-500); color: var(--brand-950); }
+.sec-head { max-width: 46rem; margin-bottom: var(--s-6); }
+.sec-head h2 { font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem); font-weight: 700; line-height: 1.1; max-width: 20ch; }
+.sec-head .lede { line-height: 1.7; }
+.sec-head h2::before { content: ''; display: block; width: 32px; height: 4px; margin-bottom: var(--s-3); border-radius: 2px; background: var(--accent-500); }
+.sec.accent .sec-head h2::before { background: var(--brand-950); }

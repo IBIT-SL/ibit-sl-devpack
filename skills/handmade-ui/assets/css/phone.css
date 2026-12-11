@@ -1,0 +1,27 @@
+/* Phone layer. Load LAST so it wins ties. A phone reads the same story in fewer screens:
+   tighter rhythm, smaller type, secondary sentences (.m-hide) dropped, rows that swipe.
+   Nothing is removed on larger screens. Body text never goes under 14px. */
+@media (max-width: 640px) {
+  :root { --gutter: 1.25rem; --header-h: 62px; --inset: .5rem; }
+  .m-hide { display: none !important; }
+  .btn-sm { font-size: var(--fs-sm); }   /* body text never under 14px on phones */
+  .sec { padding-block: 3rem; }
+  .sec.alt, .sec.dark, .sec.accent, .sec.white { border-radius: 20px; }
+  .sec-head { margin-bottom: var(--s-4); }
+  .sec-head h2 { font-size: 1.75rem; line-height: 1.14; letter-spacing: -.025em; max-width: none; }
+  .sec-head h2::before { width: 28px; margin-bottom: var(--s-2); }
+  .lede { font-size: var(--fs-base); line-height: 1.6; }
+  .hero-actions .btn, .cta-actions .btn { flex: 1 1 100%; width: 100%; }
+
+  /* Rows that swipe instead of tall stacks: add .swipe to any grid of cards */
+  .swipe { display: flex; gap: var(--s-3); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+    margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); padding-bottom: var(--s-2); }
+  .swipe::-webkit-scrollbar { display: none; }
+  .swipe > * { flex: 0 0 80%; scroll-snap-align: start; }
+
+  /* Portal screens */
+  .portal-main { padding-top: var(--s-4); }
+  .page-title h1 { font-size: 1.5rem; }
+}
+/* Touch devices: every control reaches 44px */
+@media (pointer: coarse) { .btn-sm, .chip, .tab, .side-link, .link-arrow { min-height: var(--tap); } }

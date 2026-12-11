@@ -1,0 +1,31 @@
+/* One button family. Variants only change four custom properties. */
+.btn {
+  --btn-bg: var(--brand-600); --btn-fg: var(--white); --btn-bd: var(--brand-600); --btn-bg-h: var(--brand-900);
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  min-height: var(--tap); padding: 0 var(--s-4);
+  background: var(--btn-bg); color: var(--btn-fg); border: 1px solid var(--btn-bd);
+  border-radius: var(--r-sm); font-family: var(--font-body); font-weight: 600; font-size: var(--fs-sm);
+  letter-spacing: .2px; line-height: 1; text-decoration: none; white-space: nowrap;
+  transition: background-color var(--ease-state), color var(--ease-state), border-color var(--ease-state), box-shadow var(--ease-state), transform 300ms var(--ease-out);
+}
+.btn:hover { background: var(--btn-bg-h); color: var(--btn-fg); }
+.btn svg { flex: none; transition: transform 300ms var(--ease-out); }
+.btn:hover svg:last-child:not(:first-child) { transform: translateX(3px); }   /* trailing arrow nudges */
+.btn[disabled], .btn[aria-disabled='true'] { opacity: .5; pointer-events: none; }
+.btn-secondary { --btn-bg: transparent; --btn-fg: var(--brand-900); --btn-bd: var(--brand-900); --btn-bg-h: var(--brand-50); }
+.btn-quiet     { --btn-bg: transparent; --btn-fg: var(--brand-600); --btn-bd: transparent; --btn-bg-h: var(--brand-50); padding-inline: var(--s-3); }
+.btn-accent    { --btn-bg: var(--accent-500); --btn-fg: var(--brand-950); --btn-bd: var(--accent-500); --btn-bg-h: var(--accent-300); }
+.btn-ink       { --btn-bg: var(--brand-950); --btn-bd: var(--brand-950); --btn-bg-h: var(--brand-900); }
+.btn-danger    { --btn-bg: var(--bad); --btn-bd: var(--bad); --btn-bg-h: #8f211b; }
+.btn-sm { min-height: 36px; padding: 0 var(--s-3); font-size: var(--fs-xs); }
+.btn-lg { min-height: 52px; padding: 0 var(--s-5); font-size: var(--fs-md); }
+.btn-icon { width: var(--tap); height: var(--tap); padding: 0; }
+.btn-sm.btn-icon { width: 36px; height: 36px; }
+@media (pointer: coarse), (max-width: 1000px) { .btn-sm { min-height: var(--tap); } .btn-sm.btn-icon { width: var(--tap); height: var(--tap); } }
+/* Press feedback only where the pointer is fine; touch gets the browser's own */
+@media (pointer: fine) { .btn:active { transform: scale(.98); } }
+
+.link-arrow { display: inline-flex; align-items: center; gap: var(--s-2); min-height: var(--tap); font-weight: 600; text-decoration: none; color: var(--brand-600); }
+.link-arrow svg { width: 16px; height: 16px; transition: transform 300ms var(--ease-out); }
+.link-arrow:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .3em; }
+.link-arrow:hover svg { transform: translateX(4px); }

@@ -1,0 +1,41 @@
+/* One reveal system. Gated by html.reveal-on (set by reveal.js / Reveal.tsx) so content is never
+   hidden without JavaScript, and never when the visitor prefers reduced motion.
+   data-reveal            fade and rise
+   data-reveal="media"    clip-path unfold, image settles from 112%
+   data-reveal="stagger"  children rise in sequence (--i on each child) */
+.reveal-on [data-reveal] {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity 800ms var(--ease-out), transform 800ms var(--ease-out);
+  transition-delay: var(--d, 0ms);
+}
+.reveal-on [data-reveal].is-visible { opacity: 1; transform: none; }
+.reveal-on [data-reveal='stagger'] { opacity: 1; transform: none; transition: none; }
+.reveal-on [data-reveal='stagger'] > * {
+  opacity: 0; transform: translateY(28px);
+  transition: opacity 800ms var(--ease-out), transform 800ms var(--ease-out), border-color var(--ease-state), box-shadow 280ms ease-out;
+  transition-delay: calc(var(--i, 0) * 90ms);
+}
+.reveal-on [data-reveal='stagger'].is-visible > * { opacity: 1; transform: none; }
+.reveal-on [data-reveal='stagger'].is-visible > *:hover { transition-delay: 0ms; }   /* hover must not wait on the stagger */
+.reveal-on [data-reveal='media'] { opacity: 1; transform: none; clip-path: inset(7% 7% 7% 7% round var(--r-md)); transition: clip-path 1100ms var(--ease-out); transition-delay: var(--d, 0ms); }
+.reveal-on [data-reveal='media'] > img { transform: scale(1.12); transition: transform 1400ms var(--ease-out); }
+.reveal-on [data-reveal='media'].is-visible { clip-path: inset(0 0 0 0 round var(--r-md)); }
+.reveal-on [data-reveal='media'].is-visible > img { transform: scale(1); }
+.reveal-on [data-reveal='media'].is-visible > img:hover { transform: scale(1.03); }
+
+/* Hero: runs once on load */
+@keyframes hero-settle { from { transform: scale(1.08); opacity: .6; } to { transform: scale(1); opacity: 1; } }
+@keyframes hero-rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+.hero-photo { animation: hero-settle 1100ms var(--ease-out) both; transform-origin: 60% 40%; }
+.hero-copy > * { animation: hero-rise 800ms var(--ease-out) both; }
+.hero-copy > *:nth-child(2) { animation-delay: 90ms; } .hero-copy > *:nth-child(3) { animation-delay: 180ms; } .hero-copy > *:nth-child(4) { animation-delay: 270ms; }
+
+/* Soft card lift: shadow only on hover, never at rest */
+.lift { transition: border-color var(--ease-state), box-shadow 280ms cubic-bezier(.2, 0, 0, 1), transform 450ms var(--ease-out); }
+.lift:hover { transform: translateY(-3px); box-shadow: var(--shadow-float); }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on [data-reveal], .reveal-on [data-reveal='stagger'] > *, .reveal-on [data-reveal='media'], .reveal-on [data-reveal='media'] > img { opacity: 1 !important; transform: none !important; clip-path: none !important; transition: none !important; }
+  .hero-photo, .hero-copy > * { animation: none !important; }
+  .lift:hover { transform: none; }
+}

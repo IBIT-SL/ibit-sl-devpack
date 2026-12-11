@@ -1,0 +1,420 @@
+{
+ "pack": "ibit-sl-devpack",
+ "version": "0.1.0",
+ "generated": "2026-12-10",
+ "tiers": {
+  "ui": "Design and front-end quality",
+  "engineering": "Engineering, testing, security, delivery",
+  "workflow": "Planning, thinking and process"
+ },
+ "skills": [
+  {
+   "name": "api-and-interface-design",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/api-and-interface-design"
+  },
+  {
+   "name": "ci-cd-and-automation",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/ci-cd-and-automation"
+  },
+  {
+   "name": "code-review",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/code-review"
+  },
+  {
+   "name": "code-review-and-quality",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/code-review-and-quality"
+  },
+  {
+   "name": "code-simplification",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/code-simplification"
+  },
+  {
+   "name": "codebase-design",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/codebase-design"
+  },
+  {
+   "name": "constraint-driven-development",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/constraint-driven-development"
+  },
+  {
+   "name": "debugging-and-error-recovery",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/debugging-and-error-recovery"
+  },
+  {
+   "name": "deprecation-and-migration",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/deprecation-and-migration"
+  },
+  {
+   "name": "diagnosing-bugs",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/diagnosing-bugs"
+  },
+  {
+   "name": "documentation-and-adrs",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/documentation-and-adrs"
+  },
+  {
+   "name": "domain-modeling",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/domain-modeling"
+  },
+  {
+   "name": "doubt-driven-development",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/doubt-driven-development"
+  },
+  {
+   "name": "git-guardrails-claude-code",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/misc/git-guardrails-claude-code"
+  },
+  {
+   "name": "git-workflow-and-versioning",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/git-workflow-and-versioning"
+  },
+  {
+   "name": "implement",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/implement"
+  },
+  {
+   "name": "implement-spec",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/implement-spec"
+  },
+  {
+   "name": "improve-codebase-architecture",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/improve-codebase-architecture"
+  },
+  {
+   "name": "incremental-implementation",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/incremental-implementation"
+  },
+  {
+   "name": "observability-and-instrumentation",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/observability-and-instrumentation"
+  },
+  {
+   "name": "planning-and-task-breakdown",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/planning-and-task-breakdown"
+  },
+  {
+   "name": "security-and-hardening",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/security-and-hardening"
+  },
+  {
+   "name": "security-audit",
+   "tier": "engineering",
+   "repo": "cloudflare/security-audit-skill",
+   "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+   "path": "skills/security-audit"
+  },
+  {
+   "name": "setup-matt-pocock-skills",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/setup-matt-pocock-skills"
+  },
+  {
+   "name": "setup-pre-commit",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/misc/setup-pre-commit"
+  },
+  {
+   "name": "shipping-and-launch",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/shipping-and-launch"
+  },
+  {
+   "name": "source-driven-development",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/source-driven-development"
+  },
+  {
+   "name": "spec-driven-development",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/spec-driven-development"
+  },
+  {
+   "name": "tdd",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/tdd"
+  },
+  {
+   "name": "test-driven-development",
+   "tier": "engineering",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/test-driven-development"
+  },
+  {
+   "name": "to-spec",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/to-spec"
+  },
+  {
+   "name": "to-tickets",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/to-tickets"
+  },
+  {
+   "name": "triage",
+   "tier": "engineering",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/triage"
+  },
+  {
+   "name": "accessibility-engineering",
+   "tier": "ui",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/accessibility-engineering"
+  },
+  {
+   "name": "anatomy",
+   "tier": "ui",
+   "repo": "wheresryan22/anatomy",
+   "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+   "path": "."
+  },
+  {
+   "name": "browser-testing-with-devtools",
+   "tier": "ui",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/browser-testing-with-devtools"
+  },
+  {
+   "name": "frontend-ui-engineering",
+   "tier": "ui",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/frontend-ui-engineering"
+  },
+  {
+   "name": "hallmark",
+   "tier": "ui",
+   "repo": "Nutlope/hallmark",
+   "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+   "path": "auto"
+  },
+  {
+   "name": "impeccable",
+   "tier": "ui",
+   "repo": "pbakaus/impeccable",
+   "commit": "b49177d32788f2dc585c42831d845dacf1ebed2c",
+   "path": ".agents/skills/impeccable"
+  },
+  {
+   "name": "performance-optimization",
+   "tier": "ui",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/performance-optimization"
+  },
+  {
+   "name": "context-engineering",
+   "tier": "workflow",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/context-engineering"
+  },
+  {
+   "name": "find-skills",
+   "tier": "workflow",
+   "repo": "vercel-labs/skills",
+   "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
+   "path": "skills/find-skills"
+  },
+  {
+   "name": "grill-me",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/productivity/grill-me"
+  },
+  {
+   "name": "grill-with-docs",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/grill-with-docs"
+  },
+  {
+   "name": "grilling",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/productivity/grilling"
+  },
+  {
+   "name": "handoff",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/productivity/handoff"
+  },
+  {
+   "name": "idea-refine",
+   "tier": "workflow",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/idea-refine"
+  },
+  {
+   "name": "interview-me",
+   "tier": "workflow",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/interview-me"
+  },
+  {
+   "name": "pr",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/pr"
+  },
+  {
+   "name": "prototype",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/prototype"
+  },
+  {
+   "name": "research",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/research"
+  },
+  {
+   "name": "retro",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/retro"
+  },
+  {
+   "name": "using-agent-skills",
+   "tier": "workflow",
+   "repo": "addyosmani/agent-skills",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "path": "skills/using-agent-skills"
+  },
+  {
+   "name": "wayfinder",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/wayfinder"
+  },
+  {
+   "name": "wizard",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/engineering/wizard"
+  },
+  {
+   "name": "writing-for-agents",
+   "tier": "workflow",
+   "repo": "mattpocock/skills",
+   "commit": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
+   "path": "skills/productivity/writing-for-agents"
+  }
+ ],
+ "plugins": [
+  {
+   "name": "unslop",
+   "tier": "ui",
+   "marketplace": "0design/unslop-skill",
+   "install": "unslop@unslop",
+   "note": "AI-slop audit plus rule canon (code MIT, rule texts CC BY 4.0, credit Oleg.Design)"
+  },
+  {
+   "name": "superpowers",
+   "tier": "workflow",
+   "marketplace": "obra/superpowers-marketplace",
+   "install": "superpowers@superpowers-marketplace",
+   "note": "Brainstorming, planning, TDD, debugging, verification"
+  }
+ ]
+}

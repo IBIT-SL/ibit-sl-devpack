@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showcase: IBIT SL handmade UI demo</title>
+<link rel="icon" href="data:,">
+<script>if (new URLSearchParams(location.search).has("static")) document.documentElement.dataset.motion = "off";</script>
+<link rel="stylesheet" href="../assets/css/fonts.css"><link rel="stylesheet" href="../assets/css/tokens.css"><link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/buttons.css"><link rel="stylesheet" href="../assets/css/motion.css"><link rel="stylesheet" href="../assets/css/rhythm.css">
+<link rel="stylesheet" href="../assets/css/media.css"><link rel="stylesheet" href="demo.css"><link rel="stylesheet" href="../assets/css/phone.css">
+<style>
+  .hero-wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: clamp(2.5rem, 2rem + 4vw, 5rem); }
+  .collage { position: relative; aspect-ratio: 1 / 1.02; } .collage .media-card { position: absolute; box-shadow: 0 0 0 1px rgba(10,21,56,.08); }
+  .collage .c1 { inset: 0 22% 30% 0; } .collage .c2 { inset: 18% 0 0 38%; box-shadow: var(--shadow-float); } .collage .c3 { inset: 62% 62% 0 6%; border-radius: var(--r-lg); }
+  .collage .badge-float { position: absolute; left: 4%; top: 42%; z-index: 3; display: flex; align-items: center; gap: var(--s-2); padding: 10px 14px; border-radius: var(--r-md); background: var(--white); box-shadow: var(--shadow-float); font: 600 var(--fs-sm) var(--font-body); } .badge-float b { font: 700 var(--fs-lg) var(--font-display); color: var(--brand-600); }
+  @media (max-width: 860px) { .hero-wrap { grid-template-columns: minmax(0, 1fr); } .collage { aspect-ratio: 1 / .9; } }
+  .feat-list { display: grid; gap: var(--s-3); margin: var(--s-4) 0; padding: 0; list-style: none; } .feat-list li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--s-3); align-items: start; color: var(--text-2); } .feat-list b { color: var(--brand-950); }
+  .feat-list svg { color: var(--brand-600); margin-top: 2px; }
+  .gal-note { color: var(--text-3); font-size: var(--fs-sm); margin-top: var(--s-3); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="s-sunrise"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2f77"/><stop offset=".45" stop-color="#d7569a"/><stop offset=".75" stop-color="#ff9a5a"/><stop offset="1" stop-color="#ffd27a"/></linearGradient><radialGradient id="g1s"><stop offset="0" stop-color="#fff6c8"/><stop offset=".4" stop-color="#ffd166"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient></defs>
+    <rect width="400" height="300" fill="url(#g1)"/><circle cx="250" cy="170" r="120" fill="url(#g1s)" opacity=".8"/><circle cx="250" cy="175" r="34" fill="#fff1b8"/>
+    <path d="M0 210 Q70 160 140 195 T290 185 T400 200 V300 H0Z" fill="#5a3a7a" opacity=".85"/><path d="M0 235 Q90 190 170 225 T330 220 T400 230 V300 H0Z" fill="#3b2a66"/><path d="M0 268 Q100 238 200 262 T400 255 V300 H0Z" fill="#1d1a47"/>
+    <path d="M70 90 q8 -8 16 0 q8 -8 16 0 M120 70 q6 -6 12 0 q6 -6 12 0" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/></g>
+  <g id="s-city"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1233"/><stop offset="1" stop-color="#3a3f8f"/></linearGradient></defs>
+    <rect width="400" height="300" fill="url(#g2)"/><circle cx="320" cy="62" r="26" fill="#f4f1d6"/><circle cx="332" cy="56" r="26" fill="#0f1745"/>
+    <g fill="#fff" opacity=".8"><circle cx="40" cy="40" r="1.4"/><circle cx="90" cy="70" r="1"/><circle cx="150" cy="30" r="1.6"/><circle cx="210" cy="60" r="1.1"/><circle cx="260" cy="28" r="1.3"/><circle cx="370" cy="110" r="1"/><circle cx="20" cy="110" r="1.2"/></g>
+    <g fill="#161b4d"><rect x="10" y="150" width="46" height="150"/><rect x="62" y="120" width="40" height="180"/><rect x="108" y="170" width="50" height="130"/><rect x="164" y="100" width="44" height="200"/><rect x="214" y="150" width="52" height="150"/><rect x="272" y="130" width="42" height="170"/><rect x="320" y="165" width="70" height="135"/></g>
+    <g fill="#ffd166"><rect x="70" y="135" width="6" height="8"/><rect x="84" y="150" width="6" height="8"/><rect x="172" y="118" width="6" height="8"/><rect x="186" y="140" width="6" height="8"/><rect x="172" y="165" width="6" height="8"/><rect x="224" y="168" width="6" height="8"/><rect x="240" y="190" width="6" height="8"/><rect x="282" y="150" width="6" height="8"/><rect x="18" y="170" width="6" height="8"/><rect x="332" y="185" width="6" height="8"/><rect x="118" y="190" width="6" height="8"/></g></g>
+  <g id="s-coast"><defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ad6e8"/><stop offset=".55" stop-color="#bff2ee"/><stop offset="1" stop-color="#fff0c4"/></linearGradient></defs>
+    <rect width="400" height="300" fill="url(#g3)"/><circle cx="90" cy="80" r="30" fill="#fff7c7"/>
+    <path d="M0 175 Q60 160 120 175 T240 175 T400 170 V215 H0Z" fill="#26b3c9"/><path d="M0 195 Q70 180 140 195 T280 195 T400 190 V240 H0Z" fill="#1693b3"/><path d="M0 218 Q80 205 160 220 T320 218 T400 214 V260 H0Z" fill="#0e789c"/>
+    <path d="M0 250 Q120 232 240 250 T400 244 V300 H0Z" fill="#f2d79a"/>
+    <path d="M318 252 C316 210 322 170 336 140" stroke="#5b3a1e" stroke-width="7" fill="none" stroke-linecap="round"/><g fill="#1f8a4c"><path d="M336 140 q-40 -30 -70 -10 q40 -6 70 10z"/><path d="M336 140 q-10 -44 -42 -52 q22 22 42 52z"/><path d="M336 140 q34 -36 70 -16 q-42 -4 -70 16z"/><path d="M336 140 q24 -48 56 -42 q-34 12 -56 42z"/></g></g>
+  <g id="s-peaks"><defs><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7c8ff"/><stop offset="1" stop-color="#eaf3ff"/></linearGradient></defs>
+    <rect width="400" height="300" fill="url(#g4)"/><path d="M0 200 L90 90 L150 160 L230 60 L330 170 L400 120 V300 H0Z" fill="#5170b8"/><path d="M230 60 L196 108 L222 100 L240 122 L262 96 L282 112Z" fill="#fff"/><path d="M90 90 L68 122 L90 114 L108 128Z" fill="#fff"/>
+    <path d="M0 220 L110 140 L210 215 L310 150 L400 215 V300 H0Z" fill="#2f4a8c"/><rect y="238" width="400" height="62" fill="#1c3873"/><path d="M0 252 H400 M0 266 H400" stroke="#6b8fe0" stroke-width="2" opacity=".5"/></g>
+  <g id="s-blobs"><defs><linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f4fd8"/><stop offset="1" stop-color="#8a5cc9"/></linearGradient></defs>
+    <rect width="400" height="300" fill="#0f2573"/><circle cx="120" cy="110" r="110" fill="url(#g5)"/><circle cx="290" cy="190" r="95" fill="#ffc61a"/><circle cx="330" cy="60" r="46" fill="#17a398"/><path d="M0 300 Q120 220 240 300Z" fill="#e0663a" opacity=".9"/><circle cx="60" cy="250" r="26" fill="#fff" opacity=".9"/></g>
+  <g id="s-arches"><rect width="400" height="300" fill="#f6e7cf"/><path d="M40 300 V150 a70 70 0 0 1 140 0 V300Z" fill="#e0663a"/><path d="M200 300 V120 a70 70 0 0 1 140 0 V300Z" fill="#1f4fd8"/><circle cx="110" cy="150" r="30" fill="#ffc61a"/><circle cx="270" cy="120" r="26" fill="#f6e7cf"/><rect x="340" y="190" width="60" height="110" fill="#17a398"/></g>
+</defs></svg>
+
+<header class="demo-bar"><div class="container"><a class="brand" href="index.html">IBIT SL handmade UI</a><nav class="demo-nav" aria-label="Demo pages"><a href="index.html">Components</a><a href="dashboard.html">Dashboard</a><a href="showcase.html" aria-current="page">Showcase</a><a href="portal.html">Portal</a></nav></div></header>
+
+<main>
+  <section class="container hero-wrap">
+    <div data-reveal>
+      <p class="kicker">Image-led design, built to be read</p>
+      <h1 class="display">Pictures that <em>carry</em> the page.</h1>
+      <p class="lede" style="margin-top:var(--s-4)">Big type, calm space and framed images with captions on a soft scrim. Everything sits on the same four radii and one shadow.</p>
+      <div class="hero-actions" style="display:flex;gap:var(--s-2);flex-wrap:wrap;margin-top:var(--s-5)"><a class="btn btn-lg" href="#gallery">See the gallery</a><a class="btn btn-secondary btn-lg" href="dashboard.html">Open the dashboard</a></div>
+    </div>
+    <div class="collage" data-reveal>
+      <figure class="media-card c1"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a sunrise over layered hills"><use href="#s-sunrise"/></svg></figure>
+      <figure class="media-card c2"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a coastline with a palm tree"><use href="#s-coast"/></svg></figure>
+      <figure class="media-card c3"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstract shapes in blue, yellow and teal"><use href="#s-blobs"/></svg></figure>
+      <div class="badge-float"><b>4.9</b> reader rating (sample)</div>
+    </div>
+  </section>
+
+  <section class="sec"><div class="container">
+    <div class="stat-strip" data-reveal="stagger"><div><b>4:3</b><span>Uniform frames, no jumping layouts</span></div><div><b>14px</b><span>Image radius, matched to cards</span></div><div><b>1</b><span>Shadow, only on hover</span></div><div><b>44px</b><span>Smallest tap target</span></div></div>
+  </div></section>
+
+  <section class="sec alt" id="gallery"><div class="container">
+    <div class="sec-head"><h2>A bento gallery</h2><p class="lede">Different shapes, one rhythm. Captions stay readable on any picture.</p></div>
+    <div class="bento" data-reveal="stagger">
+      <figure class="media-card b-big"><span class="chip-on-media">Featured</span><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a city skyline at night"><use href="#s-city"/></svg><figcaption><strong>The city after dark</strong><span>Night skyline, sample illustration</span></figcaption></figure>
+      <figure class="media-card b-half"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of snowy mountains over a lake"><use href="#s-peaks"/></svg><figcaption><strong>Still water</strong><span>Mountains</span></figcaption></figure>
+      <figure class="media-card b-half"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of colourful arches"><use href="#s-arches"/></svg><figcaption><strong>Arches</strong><span>Shapes</span></figcaption></figure>
+      <figure class="media-card b-sm"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a sunrise"><use href="#s-sunrise"/></svg><figcaption><strong>First light</strong><span>Sunrise over the hills</span></figcaption></figure>
+      <figure class="media-card b-sm"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a coast"><use href="#s-coast"/></svg><figcaption><strong>The coast</strong><span>Palm and sea</span></figcaption></figure>
+      <figure class="media-card b-sm"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstract circles"><use href="#s-blobs"/></svg><figcaption><strong>Orbit</strong><span>Abstract</span></figcaption></figure>
+    </div>
+    <p class="gal-note">All pictures here are illustrations drawn for the demo. Swap in your own photographs; the frames and captions do not change.</p>
+  </div></section>
+
+  <section class="sec"><div class="container split">
+    <figure class="media-frame-lg media-card" data-reveal="media"><span class="chip-on-media">Case study</span><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of snowy mountains over a lake"><use href="#s-peaks"/></svg></figure>
+    <div data-reveal>
+      <p class="kicker">Image beside text</p>
+      <h2 style="font-size:var(--fs-3xl);max-width:16ch">Show the work, then say what it did.</h2>
+      <ul class="feat-list">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span><b>Lead with the picture.</b> A large frame sets the mood before a word is read.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span><b>Keep text plain.</b> Short lines, one accent, no filler.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span><b>Make it work on a phone.</b> The pair stacks and keeps every target 44px or larger.</span></li>
+      </ul>
+      <a class="btn" href="#type">See the type <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+    </div>
+  </div></section>
+
+  <section class="sec dark" id="type"><div class="container">
+    <div class="specimen" data-reveal>
+      <div class="aa" style="color:var(--accent-500)">Aa</div>
+      <div><p style="color:var(--on-brand-2);margin:0 0 var(--s-3)">Poppins for headings, Montserrat for reading. Two faces, tight tracking, clear weights.</p>
+        <div class="weights" style="--l:rgba(255,255,255,.14)"><div style="font-weight:700;color:#fff;border-color:var(--l)">Bold 700 <small style="color:var(--on-brand-2)">Page titles</small></div><div style="font-weight:600;color:#fff;border-color:var(--l)">Semibold 600 <small style="color:var(--on-brand-2)">Section heads</small></div><div style="font-weight:500;color:#fff;border-color:var(--l)">Medium 500 <small style="color:var(--on-brand-2)">Buttons and labels</small></div><div style="font-weight:400;color:#fff;border-color:var(--l)">Regular 400 <small style="color:var(--on-brand-2)">Quotes and captions</small></div></div></div>
+    </div>
+  </div></section>
+
+  <section class="sec"><div class="container">
+    <div class="sec-head"><h2>A masonry wall</h2><p class="lede">Mixed heights, even gutters, nothing cropped badly.</p></div>
+    <div class="masonry" data-reveal="stagger">
+      <figure class="media-card" style="aspect-ratio:4/5"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a city at night"><use href="#s-city"/></svg><figcaption><strong>Night</strong><span>City</span></figcaption></figure>
+      <figure class="media-card" style="aspect-ratio:1/1"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of arches"><use href="#s-arches"/></svg><figcaption><strong>Arches</strong><span>Shapes</span></figcaption></figure>
+      <figure class="media-card" style="aspect-ratio:3/2"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a sunrise"><use href="#s-sunrise"/></svg><figcaption><strong>Dawn</strong><span>Hills</span></figcaption></figure>
+      <figure class="media-card" style="aspect-ratio:4/5"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of the coast"><use href="#s-coast"/></svg><figcaption><strong>Coast</strong><span>Sea</span></figcaption></figure>
+      <figure class="media-card" style="aspect-ratio:3/2"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of mountains"><use href="#s-peaks"/></svg><figcaption><strong>Peaks</strong><span>Lake</span></figcaption></figure>
+      <figure class="media-card" style="aspect-ratio:1/1"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstract shapes"><use href="#s-blobs"/></svg><figcaption><strong>Orbit</strong><span>Abstract</span></figcaption></figure>
+    </div>
+  </div></section>
+  <p class="foot container">By JohnnyDev, IBIT Sierra Leone &middot; Apache License 2.0</p>
+</main>
+<script type="module" src="../assets/js/reveal.js"></script>
+</body></html>

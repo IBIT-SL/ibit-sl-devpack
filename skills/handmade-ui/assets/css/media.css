@@ -1,0 +1,31 @@
+/* Image-led layouts: display type, bento grids, media cards with captions, split features, stat strips, masonry.
+   Images and illustrations sit in 14px-radius frames with a hairline ring; captions sit on a bottom scrim so text
+   stays readable on any picture; hover zooms the image slowly. Needs tokens.css and base.css. */
+.display { font: 700 clamp(2.6rem, 1.2rem + 6vw, 6rem) / .98 var(--font-display); letter-spacing: -.05em; text-wrap: balance; margin: 0; color: var(--brand-950); }
+.display em { font-style: normal; background: linear-gradient(100deg, var(--brand-600), var(--series-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.kicker { font: 600 var(--fs-sm) var(--font-body); color: var(--brand-600); letter-spacing: .01em; margin: 0 0 var(--s-3); }
+
+.media-frame-lg, .media-card { position: relative; margin: 0; overflow: hidden; isolation: isolate; border-radius: var(--r-md); background: var(--paper-3); box-shadow: 0 0 0 1px rgba(10, 21, 56, .08); }
+.media-card > svg, .media-card > img, .media-frame-lg > svg, .media-frame-lg > img { width: 100%; height: 100%; object-fit: cover; transition: transform 1100ms var(--ease-out); }
+.media-card:hover > svg, .media-card:hover > img { transform: scale(1.045); }
+.media-card figcaption, .media-card .cap { position: absolute; inset: auto 0 0 0; display: grid; gap: 2px; padding: var(--s-6) var(--s-4) var(--s-4); color: #fff; background: linear-gradient(to top, rgba(8, 16, 44, .82), rgba(8, 16, 44, 0)); }
+.media-card figcaption strong, .media-card .cap strong { font: 600 var(--fs-md) / 1.2 var(--font-display); letter-spacing: -.02em; }
+.media-card figcaption span, .media-card .cap span { font-size: var(--fs-sm); color: rgba(255, 255, 255, .82); }
+.chip-on-media { position: absolute; top: var(--s-3); left: var(--s-3); z-index: 2; padding: 4px 10px; border-radius: var(--r-pill); background: rgba(255, 255, 255, .92); color: var(--brand-950); font: 700 12px var(--font-body); letter-spacing: .02em; }
+
+.bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: minmax(9rem, 14vw); gap: var(--s-3); }
+.bento > * { min-height: 0; }
+.b-tall { grid-row: span 2; } .b-half { grid-column: span 3; } .b-wide { grid-column: span 4; } .b-big { grid-column: span 3; grid-row: span 2; } .b-sm { grid-column: span 2; }
+@media (max-width: 900px) { .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 11rem; } .b-half, .b-wide, .b-big, .b-sm { grid-column: span 2; } .b-big { grid-row: span 2; } }
+
+.split { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+.split.rev > :first-child { order: 2; } @media (max-width: 860px) { .split { grid-template-columns: minmax(0, 1fr); } .split.rev > :first-child { order: 0; } }
+.split .media-frame-lg { aspect-ratio: 5 / 4; }
+.stat-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-4); }
+.stat-strip div { border-top: 3px solid var(--accent-500); padding-top: var(--s-3); } .stat-strip b { display: block; font: 700 clamp(2rem, 1.4rem + 2.4vw, 3.4rem) / 1 var(--font-display); letter-spacing: -.045em; color: var(--brand-950); font-variant-numeric: tabular-nums; }
+.stat-strip span { font-size: var(--fs-sm); color: var(--text-2); } @media (max-width: 720px) { .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.masonry { columns: 3 14rem; column-gap: var(--s-3); } .masonry > * { break-inside: avoid; margin-bottom: var(--s-3); }
+.specimen { display: grid; gap: var(--s-4); grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: end; } @media (max-width: 860px) { .specimen { grid-template-columns: minmax(0, 1fr); } }
+.specimen .aa { font: 700 clamp(7rem, 4rem + 14vw, 14rem) / .85 var(--font-display); letter-spacing: -.06em; color: var(--brand-600); }
+.weights { display: grid; gap: 2px; } .weights div { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-3); border-bottom: 1px solid var(--line); padding: 6px 0; font-family: var(--font-display); font-size: clamp(1.3rem, 1rem + 1.2vw, 2.1rem); letter-spacing: -.02em; color: var(--brand-950); } .weights small { font: 500 var(--fs-xs) var(--font-body); color: var(--text-3); letter-spacing: 0; }
+@media (prefers-reduced-motion: reduce) { .media-card > svg, .media-card > img { transition: none; transform: none !important; } }

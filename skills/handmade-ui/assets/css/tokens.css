@@ -1,0 +1,50 @@
+/* ibit-sl-handmade-ui tokens. Swap the brand and accent ramps; keep the scales (space, radius, shadow, motion).
+   Rule: a literal colour, size or duration appears here and nowhere else. */
+:root {
+  /* Brand ramp (replace with the client's colours) */
+  --brand-950: #0a1538; --brand-900: #0f2573; --brand-700: #1d3fb3;
+  --brand-600: #1f4fd8; --brand-500: #3d6af0; --brand-200: #c9d8fb; --brand-100: #e3ebfd; --brand-50: #f2f6ff;
+  /* One accent, used sparingly: rules, focus on dark, active marker */
+  --accent-600: #c98b00; --accent-500: #ffc61a; --accent-300: #ffdb66; --accent-100: #fff3c7;
+  --white: #fff;
+
+  /* Neutrals, tinted toward the brand hue (never pure grey) */
+  --paper: #fff; --paper-2: #f3f6fd; --paper-3: #e5ebf8;
+  --line: #e2e8f5; --rule: #d3dbee; --line-strong: #6e7ba3;
+  --text: #101b3d; --text-2: #3d4766; --text-3: #566079;   /* text-3 still passes 4.5:1 on paper */
+  --on-brand: #f3f6ff; --on-brand-2: #b9c6ea;
+
+  /* Status: always paired with an icon and a word */
+  --ok: #17703f; --ok-bg: #e1f3e8; --warn: #85560a; --warn-bg: #fcefc8;
+  --bad: #ad2a22; --bad-bg: #fbe5e2; --info: #1b49a8; --info-bg: #e4ecfc;
+
+  /* Type: one display face, one body face */
+  --font-display: 'Poppins', 'Montserrat', system-ui, sans-serif;
+  --font-body: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-xs: .75rem; --fs-sm: .875rem; --fs-base: .9375rem; --fs-md: 1rem; --fs-lg: 1.0625rem;
+  --fs-xl: clamp(1.25rem, 1.1rem + .5vw, 1.5rem);
+  --fs-2xl: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  --fs-3xl: clamp(1.85rem, 1.3rem + 1.7vw, 2.75rem);
+  --fs-display: clamp(2.25rem, 1.2rem + 3.4vw, 4rem);
+
+  /* Space: 8px rhythm, 4px micro-step */
+  --s-1: .25rem; --s-2: .5rem; --s-3: 1rem; --s-4: 1.5rem; --s-5: 2rem; --s-6: 3rem; --s-7: 4rem; --s-8: 6rem; --s-10: 8rem;
+
+  /* Shape: four radii, one pill */
+  --r-xs: 4px; --r-sm: 8px; --r-md: 14px; --r-lg: 28px; --r-pill: 999px;
+
+  /* Depth: ONE floating shadow. Everything else is a tonal layer or a 1px line. */
+  --shadow-float: 0 24px 48px -24px rgba(10, 21, 56, .38), 0 2px 8px rgba(10, 21, 56, .06);
+  --shadow-sheet: 0 -10px 30px -10px rgba(12, 33, 96, .3);
+
+  /* Layout */
+  --container: 1200px; --container-portal: 1440px;
+  --gutter: clamp(1rem, .4rem + 3vw, 2.5rem);
+  --header-h: 68px; --measure: 66ch; --tap: 44px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-state: 150ms ease-out;
+  --dur-1: 150ms; --dur-2: 280ms; --dur-3: 450ms;
+  color-scheme: light;
+}

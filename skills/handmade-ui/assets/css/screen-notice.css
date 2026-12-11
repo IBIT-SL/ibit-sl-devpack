@@ -1,0 +1,15 @@
+/* Small-screen notice: dark bar, bottom of the viewport, dismissible once per visit. */
+.screen-notice {
+  position: fixed; z-index: 140; left: var(--s-3); right: var(--s-3); bottom: var(--s-3);
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: start; gap: var(--s-3);
+  padding: var(--s-3); border-radius: var(--r-md); background: var(--brand-950); color: var(--on-brand); box-shadow: var(--shadow-float);
+  animation: hero-rise 500ms var(--ease-out) both;
+}
+.screen-notice svg { color: var(--accent-500); margin-top: 2px; }
+.screen-notice p { margin: 0; font-size: var(--fs-sm); line-height: 1.5; }
+.screen-notice strong { display: block; color: var(--white); }
+.screen-notice .btn { color: var(--on-brand); } .screen-notice .btn:hover { background: rgba(255,255,255,.1); color: var(--white); }
+.screen-notice .btn svg { color: currentColor; margin: 0; }
+body:has(.portal-tabs) .screen-notice { bottom: calc(64px + var(--s-3)); }   /* clear a bottom tab bar */
+@media (prefers-reduced-motion: reduce) { .screen-notice { animation: none; } }
+.screen-notice[hidden] { display: none; }

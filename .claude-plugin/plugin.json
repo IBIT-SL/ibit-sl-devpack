@@ -1,0 +1,13 @@
+{
+  "name": "ibit-sl-devpack",
+  "displayName": "IBIT SL devpack",
+  "version": "0.1.0",
+  "description": "One pack for developers: a task router, the IBIT SL handmade UI design system, an authorised Cloudflare security test, and helpers for tokens, motion, copy, phone layout and portal shells. Installs 56 more skills by other authors with one command.",
+  "author": {
+    "name": "JohnnyDev, IBIT Sierra Leone",
+    "url": "https://innovatebitech.com"
+  },
+  "homepage": "https://innovatebitech.com",
+  "license": "Apache-2.0",
+  "keywords": ["skills", "ui", "design-system", "security", "cloudflare", "accessibility", "developer-tools", "claude-code"]
+}

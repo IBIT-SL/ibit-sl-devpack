@@ -1,0 +1,18 @@
+{
+  "name": "ibit-sl-devpack",
+  "description": "IBIT Sierra Leone developer skills: handmade UI design system, Cloudflare security test, and a router to the best skills for every stage of a project.",
+  "owner": {
+    "name": "IBIT Sierra Leone",
+    "url": "https://innovatebitech.com"
+  },
+  "plugins": [
+    {
+      "name": "ibit-sl-devpack",
+      "source": "./",
+      "description": "Task router, IBIT SL handmade UI, Cloudflare security test, and helper skills for design tokens, motion, copy, phone layout and portal shells.",
+      "version": "0.1.0",
+      "license": "Apache-2.0",
+      "keywords": ["skills", "ui", "design-system", "security", "cloudflare", "developer-tools"]
+    }
+  ]
+}
